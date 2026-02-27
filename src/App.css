@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+section.banner {
+  background-color: #1a1a1a;
+  padding: 80px 24px;
+  min-height: 360px;
+}
+
+section.sobre {
+  background-color: #242424;
+  padding: 80px 24px;
+  min-height: 300px;
+}
+
+section.habilidades {
+  background-color: #1a1a1a;
+  padding: 80px 24px;
+  min-height: 300px;
+}
+
+section.projetos {
+  background-color: #242424;
+  padding: 80px 24px;
+  min-height: 560px;
+}
+
+section.work {
+  background-color: #1a1a1a;
+  padding: 80px 24px;
+  min-height: 180px;
+}
+
+footer.footer {
+  background-color: #101010;
+  padding: 20px 30px;
+  border-top: 2px solid #2a2a2a;
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-80px);
+  transition: all 0.8s ease;
+}
+
+.fade-right {
+  opacity: 0;
+  transform: translateX(80px);
+  transition: all 0.8s ease;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateX(0) translateY(0);
+}

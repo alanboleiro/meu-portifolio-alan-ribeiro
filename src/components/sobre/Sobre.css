@@ -1,0 +1,46 @@
+.sobre-container {
+  max-width: 56em;
+  margin: 0 auto;
+  color: #efefef;
+}
+
+h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: #ff6b35;
+  margin: 0;
+  padding-bottom: 18px;
+}
+
+.sobre-container p {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.links-tecnologias {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+.links-tecnologias a {
+  display: flex;
+  color: #fff;
+}
+
+.links-tecnologias svg {
+  transition: 0.3s;
+}
+
+.links-tecnologias svg:hover {
+  color: #ff6b35;
+}
+
+/* RESPONSIVO */
+
+@media screen and (max-width: 830px) {
+  .links-tecnologias {
+    margin-top: 45px;
+  }
+}

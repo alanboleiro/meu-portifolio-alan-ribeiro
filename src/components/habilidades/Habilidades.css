@@ -1,0 +1,40 @@
+.habilidades-container {
+  max-width: 72em;
+  margin: 0 auto;
+}
+
+.minhas-habilidades {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.skills-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.skills-card-container div {
+  flex: 1 1 250px;
+  max-width: 530px;
+  padding: 12px 0;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #242424;
+  border-radius: 10px;
+  border: 1px solid #404040;
+  transition: 0.3s;
+}
+
+.skills-card-container div:hover {
+  border: 1px solid #ff6b35;
+  transform: translateY(-5px);
+}
+
+.skills-card-container div p {
+  color: #fff;
+  font-size: 18px;
+}

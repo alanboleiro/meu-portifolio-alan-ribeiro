@@ -1,0 +1,65 @@
+.work-container {
+  max-width: 56em;
+  margin: 0 auto;
+  color: #efefef;
+}
+
+.work-container p {
+  text-align: center;
+  font-size: 18px;
+  line-height: 28px;
+  padding-bottom: 18px;
+}
+
+.work-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.work-button a {
+  padding: 16px 32px;
+  color: #efefef;
+  text-decoration: none;
+  border-radius: 10px;
+  background-color: #ff6b35;
+  border: 1px solid #ff6b35;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.work-button a:hover {
+  background-color: #ff5213;
+}
+
+.button-linkedin a {
+  background-color: #1a1a1a;
+  border: 2px solid #ff6b35;
+  color: #ff6b35;
+}
+
+.button-linkedin a:hover {
+  background-color: #ff6b35;
+  color: #fff;
+}
+
+/* RESPONSIVO */
+
+@media screen and (max-width: 410px) {
+  .work-button {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .work-button a,
+  .button-linkedin {
+    flex: 1 1 300px;
+  }
+
+  .work-button a,
+  .button-linkedin a {
+    justify-content: center;
+  }
+}

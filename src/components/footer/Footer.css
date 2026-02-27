@@ -1,0 +1,13 @@
+.footer-container {
+  text-align: center;
+  font-size: 16px;
+  color: #99a1af;
+}
+
+/* RESPONSIVO */
+
+@media screen and (max-width: 435px) {
+  .footer-container p {
+    font-size: 14px;
+  }
+}
